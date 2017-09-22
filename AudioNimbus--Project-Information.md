@@ -1,6 +1,7 @@
 AudioNimbus is an audio distribution web application for uploading music, podcasts, and other audio, enabling users to share their original audio content. It will be built in a Node.js environment, along with Express.js, MongoDB, and React. This will enable us to use JavaScript for both client-side and server-side environments.
 
 
+In our MVP,
 
 The user will be able to:
 
@@ -9,6 +10,8 @@ The user will be able to:
 3. Upload audio content to their profile
 4. View audio content on other user profiles
 5. Listen to audio content on a custom player
+
+These are our add-on features,
 
 The user will also be able to enjoy these additional features:
 
