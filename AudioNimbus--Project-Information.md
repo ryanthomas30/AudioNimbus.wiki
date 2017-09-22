@@ -10,7 +10,7 @@ The user will be able to:
 4. View audio content on other user profiles
 5. Listen to audio content on a custom player
 
-The user will also be able to enjoy these features:
+The user will also be able to enjoy these additional features:
 
 1. Comment on audio content
 2. Subscribe to and receive a feed on a user’s content
