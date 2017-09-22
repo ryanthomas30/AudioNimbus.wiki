@@ -20,8 +20,9 @@ The user will also be able to enjoy these features:
 
 
 Team Members:
-Tommy Li will focus on front-end development and detecting bugs.
-Ryan Thomas will focus on back-end development for this project.
-Jorge Xelo will focus on front-end development and project management. 
+
+1. Tommy Li will focus on front-end development and detecting bugs.
+2. Ryan Thomas will focus on back-end development for this project.
+3. Jorge Xelo will focus on front-end development and project management. 
 
 
