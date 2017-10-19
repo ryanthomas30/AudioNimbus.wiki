@@ -67,4 +67,4 @@ When creating a pull request, please name it according to the issue number. For 
 
 
 
-If there are any questions, please feel free to e-mail any one of us. 
+If there are any questions, please feel free to e-mail any one of us or contact us through Ryver. 
