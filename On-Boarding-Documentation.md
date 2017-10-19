@@ -53,3 +53,11 @@ In `/AudioNimbus/server` run `npm run dev`
 Anywhere, run `mongod` 
 
 Open your browser and visit: `http://localhost:3000/`
+
+
+2. Creating a Pull Request
+
+When creating a pull request, please name it according to the issue number. For example, if the issue number is #50, it should be "#50 I changed something". Also, please use keywords like resolves, fixes, and closes, followed by the issue number in the description. You can add all three members of our project as reviewers (ryanthomas30, jorgexelo95,tli27). 
+
+
+If there are any questions, please feel free to e-mail any one of us. 
