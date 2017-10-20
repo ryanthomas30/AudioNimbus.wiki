@@ -1,6 +1,6 @@
 Welcome to AudioNimbus! We are delighted to have you join us as a contributor to our project. You will find the necessary instructions below helpful to get our project running. 
 
-1. Project Setup
+## Project Setup
 
 #### Clone Repo
 
@@ -10,33 +10,26 @@ Welcome to AudioNimbus! We are delighted to have you join us as a contributor to
 
 `cd ~/AudioNimbus`
 
-#### Install FrontEnd Dependencies
+#### Install Dependencies
 
 `npm install`
 
-#### Move Into AudioNimbus server Folder
+#### Add Environment Variables
 
-`cd ~/AudioNimbus/server`
+Add a file called `.env` in the root directory `~/AudioNimbus` containing:
 
-#### Install BackEnd Dependencies
+```
+MONGODB_URI=mongodb://localhost:auth/auth
+SECRET=<STRING>
+```
 
-`npm install`
-
-#### Add config.js
-
-Add a file called `config.js` containing:
-
-`module.exports={
-  secret: '<String>'
-};`
-
-*Replace <String> with any string of 10 or more characters
+*Set SECRET to any string of 10 or more characters*
   
-#### Install MongoDB
+#### Download MongoDB
 
 https://www.mongodb.com/download-center?jmp=nav#community
 
-#### Run MongoDB
+#### Install MongoDB
 
 https://docs.mongodb.com/manual/installation/
 
@@ -46,16 +39,14 @@ Scroll down to "Tutorials" and follow instructions based on operating system. Ad
 
 In 3 separate instances of terminal/command prompt, please run these commands:
 
-In `~/AudioNimbus` run `npm start`
-
-In `/AudioNimbus/server` run `npm run dev`
+In `~/AudioNimbus` run `npm run dev` and `npm run dev-server`
 
 Anywhere, run `mongod` 
 
 Open your browser and visit: `http://localhost:3000/`
 
 
-2. Contributing to our Project
+## Contributing to our Project
 
 Please create your own branch from develop naming it with the issue number and a keyword. For example, issue #36 was created for deployment, the branch name should be something like "#36 deployment". 
 
