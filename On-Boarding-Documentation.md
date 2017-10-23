@@ -48,12 +48,12 @@ Open your browser and visit: `http://localhost:3000/`
 
 ## Contributing to our Project
 
-Please create your own branch from develop naming it with the issue number and a keyword. For example, issue #36 was created for deployment, the branch name should be something like "#36 deployment". 
+Please create your own branch from develop naming it with the issue number and a keyword. For example, issue #36 was created for deployment, the branch name should be something like "#36-deployment". 
 
 
-3. Creating a Pull Request
+### Creating a Pull Request
 
-When creating a pull request, please name it according to the issue number. For example, if the issue number is #50, it should be "#50 I changed something". Also, please use keywords like resolves, fixes, and closes, followed by the issue number in the description. You can add all three members of our project as reviewers (ryanthomas30, jorgexelo95,tli27). 
+When creating a pull request, please name it according to the issue number. For example, if the issue number is #50, it should be "#50 I changed something". Also, please use keywords like resolves, fixes, and closes, followed by the issue number in the description. You can add all three members of our project as reviewers (ryanthomas30,  jorgexelo95, tommy-li). 
 
 
 
