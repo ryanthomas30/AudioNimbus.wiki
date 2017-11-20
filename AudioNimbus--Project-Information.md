@@ -21,11 +21,3 @@ The user will also be able to enjoy these additional features:
 4. View a history of audio content that was viewed previously
 
 
-
-Team Members:
-
-1. Tommy Li will focus on front-end development and debugging.
-2. Ryan Thomas will focus on back-end development for this project.
-3. Jorge Xelo will focus on front-end development and project management. 
-
-
